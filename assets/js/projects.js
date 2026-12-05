@@ -32,16 +32,16 @@ window.MK_PROJECTS = [
   video: "assets/img/headphones.mp4",
   link: ""
 },
-  {
+ {
     id: "article",
     category: "writing",
-    title: "Article or blog post",
-    status: "Sample slot",
-    description: "Add a short description: the brief, your approach and what you made.",
-    tools: "Add the tools you used",
+    title: "Gravity's Ultimate Triumph: The Science of Black Holes",
+    status: "Concept project",
+    description: "Science article exploring what black holes are, how light bends around gravity, and how stellar and supermassive black holes form.",
+    tools: "Canva, AI Writing Tools",
     image: "",
     video: "",
-    link: ""
+    link: "assets/img/watermarked article.pdf"
   },
   {
     id: "website-copy",
