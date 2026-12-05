@@ -46,13 +46,13 @@ window.MK_PROJECTS = [
   {
     id: "website-copy",
     category: "writing",
-    title: "Website copy",
-    status: "Sample slot",
-    description: "Add a short description: the brief, your approach and what you made.",
-    tools: "Add the tools you used",
-    image: "",
+    title: "Hero & Service Website Copy",
+    status: "Concept project",
+    description: "Crafted punchy hero headlines, value proposition copy, and clear calls to action for MK Digital Atelier.",
+    tools: "Canva, AI Writing Tools",
+    image: "assets/img/1.jpg",
     video: "",
-    link: ""
+    link: "assets/img/1.jpg"
   },
   {
     id: "editing-seo",
