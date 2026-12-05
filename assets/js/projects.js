@@ -32,16 +32,16 @@ window.MK_PROJECTS = [
   video: "assets/img/headphones.mp4",
   link: ""
 },
- {
+{
     id: "article",
     category: "writing",
     title: "Gravity's Ultimate Triumph: The Science of Black Holes",
     status: "Concept project",
-    description: "Science article exploring what black holes are, how light bends around gravity, and how stellar and supermassive black holes form.",
+    description: "Two-page science article covering black holes, gravity bending light, stellar and supermassive formation, spaghettification, LIGO, and Event Horizon Telescope milestones.",
     tools: "Canva, AI Writing Tools",
     image: "",
     video: "",
-    link: "assets/img/watermarked article.pdf"
+    link: "assets/img/blackholes.pdf"
   },
   {
     id: "website-copy",
