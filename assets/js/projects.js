@@ -57,12 +57,12 @@ window.MK_PROJECTS = [
   {
     id: "editing-seo",
     category: "writing",
-    title: "Editing and SEO sample",
-    status: "Sample slot",
-    description: "Add a short description: the brief, your approach and what you made.",
-    tools: "Add the tools you used",
+    title: "4 Key Benefits of Content Marketing for Small Businesses",
+    status: "Concept project",
+    description: "Edited a raw draft into a clear, SEO-optimized sample with metadata, target keyword placement, scannable bullet points, and a call to action.",
+    tools: "Google Docs, Grammarly, SEO Optimization",
     image: "",
     video: "",
-    link: ""
-  }
+    link: "assets/img/MK Digital Atelier SEO Editing Sample.pdf"
+  },
 ];
