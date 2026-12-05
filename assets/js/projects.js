@@ -30,7 +30,17 @@ window.MK_PROJECTS = [
     ["article", "writing", "Article or blog post"],
     ["website-copy", "writing", "Website copy"],
     ["editing-seo", "writing", "Editing and SEO sample"],
-    ["product-promo", "video", "Product promotional video"],
+    {
+    id: "product-promo",
+    category: "video",
+    title: "Product Promotional Video",
+    status: "Concept project",
+    description: "Short promotional video designed to highlight product features and brand aesthetic.",
+    tools: "Google Flow, CapCut, Canva",
+    image: "",
+    video: "assets/img/promo-ad.mp4",
+    link: ""
+  },,
     ["cinematic-ad", "video", "Cinematic advertisement concept"],
     ["business-site", "web", "Business website"],
     ["landing-page", "web", "Landing page"]
