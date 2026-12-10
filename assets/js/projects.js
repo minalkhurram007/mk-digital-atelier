@@ -41,7 +41,7 @@ window.MK_PROJECTS = [
     tools: "Canva, AI Writing Tools",
     image: "assets/img/blackholes.png",
     video: "",
-    link: "assets/img/blackholes.pdf"
+    link: "assets/img/blackholes2.png"
   },
   {
     id: "website-copy",
