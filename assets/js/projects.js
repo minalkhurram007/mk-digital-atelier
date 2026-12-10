@@ -21,25 +21,25 @@ window.MK_PROJECTS = [
     video: "assets/img/new ad.mp4",
     link: ""
   },
- {
-  id: "product-promo",
-  category: "video",
-  title: "Product Promotional Video",
-  status: "Concept project",
-  description: "Short promotional video highlighting headphones features and brand aesthetic.",
-  tools: "Google Flow, CapCut, Canva",
-  image: "",
-  video: "assets/img/headphones.mp4",
-  link: ""
-},
-{
+  {
+    id: "product-promo",
+    category: "video",
+    title: "Product Promotional Video",
+    status: "Concept project",
+    description: "Short promotional video highlighting headphones features and brand aesthetic.",
+    tools: "Google Flow, CapCut, Canva",
+    image: "",
+    video: "assets/img/headphones.mp4",
+    link: ""
+  },
+  {
     id: "article",
     category: "writing",
     title: "Gravity's Ultimate Triumph: The Science of Black Holes",
     status: "Concept project",
     description: "Two-page science article covering black holes, gravity bending light, stellar and supermassive formation, spaghettification, LIGO, and Event Horizon Telescope milestones.",
     tools: "Canva, AI Writing Tools",
-    image: "",
+    image: "assets/img/blackholes.png",
     video: "",
     link: "assets/img/blackholes.pdf"
   },
@@ -64,5 +64,5 @@ window.MK_PROJECTS = [
     image: "",
     video: "",
     link: "assets/img/MK Digital Atelier SEO Editing Sample.pdf"
-  },
+  }
 ];
