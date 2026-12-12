@@ -28,7 +28,7 @@ window.MK_PROJECTS = [
     status: "Concept project",
     description: "Short promotional video highlighting headphones features and brand aesthetic.",
     tools: "Google Flow, CapCut, Canva",
-    image: "ad-thumb.jpeg",
+    image: "assets/img/ad-thumb.jpeg",
     video: "assets/img/headphones-ad.mp4",
     link: ""
   },
