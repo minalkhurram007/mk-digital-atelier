@@ -17,7 +17,7 @@ window.MK_PROJECTS = [
     status: "Concept project",
     description: "Short-form AI-assisted video advertisement created for social media promotion.",
     tools: "Google Flow, CapCut, Canva",
-    image: "",
+    image: "assets/img/ad-thumb.jpeg",
     video: "assets/img/perfume-ad.mp4",
     link: ""
   },
