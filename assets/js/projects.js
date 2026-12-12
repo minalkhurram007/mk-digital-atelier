@@ -21,14 +21,14 @@ window.MK_PROJECTS = [
     video: "assets/img/perfume-ad.mp4",
     link: ""
   },
-  {
+ {
     id: "product-promo",
     category: "video",
     title: "Product Promotional Video",
     status: "Concept project",
     description: "Short promotional video highlighting headphones features and brand aesthetic.",
     tools: "Google Flow, CapCut, Canva",
-    image: "assets/img/ad-thumb.jpeg",
+    image: "assets/img/pic3.jpeg",
     video: "assets/img/headphones-ad.mp4",
     link: ""
   },
