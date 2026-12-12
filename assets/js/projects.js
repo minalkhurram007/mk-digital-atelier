@@ -18,7 +18,7 @@ window.MK_PROJECTS = [
     description: "Short-form AI-assisted video advertisement created for social media promotion.",
     tools: "Google Flow, CapCut, Canva",
     image: "",
-    video: "assets/img/new ad.mp4",
+    video: "assets/img/perfume-ad.mp4",
     link: ""
   },
   {
